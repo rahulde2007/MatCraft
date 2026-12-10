@@ -1,0 +1,27 @@
+# Dependencies
+/node_modules
+
+# Next.js
+/.next/
+/out/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Miscellaneous
+.DS_Store
+Thumbs.db
+*.pem
+
+# Vercel
+.vercel
+
+# TypeScript
+*.tsbuildinfo
+
+# IDE and editor
+.vscode/*
+!.vscode/extensions.json
+.idea/
